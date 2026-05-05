@@ -9,9 +9,9 @@ import json
 from collections import defaultdict
 
 # ========== ТВОИ ДАННЫЕ ==========
-BOT_TOKEN = "СЮДА ВСТАВЬ СВОЙ ТОКЕН ОТ BOTFATHER"
-CHAT_ID = СЮДА ВСТАВЬ СВОЙ CHAT_ID  # ID группы (с -100) или личный ID
-TOPIC_ID = None  # Если бот пишет в тему группы — вставь ID темы, если нет — оставь None
+BOT_TOKEN = "8267976927:AAH18HTmao56HTOUYIEBARiOdZBhfgVJgDc"
+CHAT_ID = 1718296443  # ID группы (с -100) или личный ID
+TOPIC_ID = -1003979628356  # Если бот пишет в тему группы — вставь ID темы, если нет — оставь None
 # =================================
 
 bot = telebot.TeleBot(BOT_TOKEN)
